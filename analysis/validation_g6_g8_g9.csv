@@ -1,0 +1,6 @@
+date,result,monthly,wedge,db_prod,tri_prod,test,symbol,db_tuned
+2024-02-27,no-data,,,,,"monthly C&H — yfinance unavailable, skip",DISHMAN,
+2023-11-21,,NEAR w=18,-,BREAKOUT,-,"multi-year cup (already caught on weekly, retest monthly)",INDIGOPNTS,WATCH w=100
+2024-01-09,,NEAR w=48,-,-,-,multi-year base,JSWENERGY,BREAKOUT w=100
+2024-01-04,,WATCH w=58,-,-,-,double bottom with projection,IFBAGRO,WATCH w=200
+2023-06-21,,WATCH w=58,-,-,-,descending wedge breakout,ZENSARTECH,BREAKOUT w=250

@@ -1,0 +1,24 @@
+ts,symbol,pattern,prod_daily,prod_weekly,prod_hit,v1_daily,v1_weekly,v1_hit,full_daily,full_weekly,full_hit,full_d_cup_bars,full_w_cup_bars,full_d_neckline,full_w_neckline
+2022-11-15,NCC,Cup & Handle (descending handle channel),NEAR:33.1%,NEAR:46.5%,True,NEAR:33.1%,NEAR:46.5%,True,NEAR:37.8%,NEAR:46.5%,True,240,65,flat,descending
+2022-11-16,TEXMACORAIL,Cup & Handle,NEAR:34.6%,NEAR:54.1%,True,NEAR:34.6%,NEAR:54.1%,True,NEAR:34.6%,NEAR:62.9%,True,120,90,flat,flat
+2022-12-13,YESBANK,Cup & Handle,-,-,False,-,-,False,-,-,False,,,,
+2023-01-01,TATASTEEL,Cup & Handle,-,-,False,-,-,False,NEAR:37.1%,NEAR:37.1%,True,180,30,descending,descending
+2023-03-19,APOLLOHOSP,Cup & Handle (descending neckline),-,-,False,-,NEAR:43.4%,True,WATCH:33.0%,NEAR:43.4%,True,240,65,flat,descending
+2023-04-01,HDFCBANK,Cup & Handle (descending neckline),-,NEAR:25.4%,True,-,NEAR:25.4%,True,NEAR:25.3%,NEAR:25.4%,True,240,65,flat,flat
+2023-04-06,CHOLAFIN,Cup & Handle (descending neckline),-,NEAR:42.8%,True,-,NEAR:42.8%,True,NEAR:25.4%,NEAR:42.8%,True,240,65,flat,flat
+2023-07-19,TATACONSUM,Cup & Handle (descending neckline),NEAR:22.6%,-,True,NEAR:22.6%,-,True,NEAR:22.6%,NEAR:26.9%,True,90,90,flat,descending
+2023-07-19,WIPRO,Cup & Handle (flat neckline),NEAR:14.8%,-,True,NEAR:14.8%,-,True,NEAR:20.7%,-,True,240,,flat,
+2023-10-01,ACC,Cup & Handle (slight descending neckline),-,-,False,-,-,False,NEAR:41.3%,-,True,240,,descending,
+2023-10-12,METROPOLIS,Cup & Handle (descending neckline),-,-,False,-,-,False,NEAR:34.2%,NEAR:22.9%,True,240,30,descending,flat
+2023-11-21,INDIGOPNTS,Cup & Handle (flat neckline),-,NEAR:43.3%,True,-,NEAR:43.3%,True,WATCH:41.7%,NEAR:56.3%,True,180,90,flat,descending
+2023-12-05,SBIN,Cup & Handle (flat neckline),-,-,False,-,-,False,NEAR:19.1%,NEAR:34.0%,True,180,90,flat,flat
+2023-12-18,IBREALEST,Cup & Handle (descending neckline),NEAR:33.8%,NEAR:51.4%,True,NEAR:33.8%,NEAR:51.4%,True,NEAR:51.2%,NEAR:51.4%,True,240,65,flat,descending
+2024-01-09,JSWENERGY,Cup & Handle inside ascending channel,-,NEAR:54.8%,True,-,NEAR:54.8%,True,NEAR:57.4%,NEAR:59.8%,True,240,90,flat,flat
+2024-03-03,JAMNAAUTO,Cup & Handle (descending neckline),-,-,False,NEAR:25.1%,-,True,NEAR:31.6%,NEAR:29.2%,True,240,90,flat,descending
+2024-03-07,GRAPHITE,Cup & Handle (flat neckline),NEAR:30.7%,NEAR:54.9%,True,NEAR:30.7%,NEAR:54.9%,True,NEAR:30.7%,NEAR:65.6%,True,90,130,flat,descending
+2024-04-01,BASF,Cup & Handle (descending neckline),NEAR:30.5%,NEAR:31.6%,True,NEAR:30.5%,NEAR:31.6%,True,NEAR:30.5%,NEAR:44.1%,True,120,130,flat,descending
+2024-04-01,MUTHOOTFIN,Cup & Handle (descending neckline),NEAR:22.6%,NEAR:42.0%,True,NEAR:22.6%,NEAR:42.0%,True,NEAR:22.6%,NEAR:46.3%,True,120,130,flat,descending
+2024-05-02,SARDAEN,Cup & Handle + resistance box,NEAR:31.7%,-,True,NEAR:31.7%,-,True,NEAR:32.0%,-,True,90,,descending,
+2024-06-10,MARICO,Cup & Handle (flat neckline) + volume,NEAR:20.6%,-,True,NEAR:20.6%,-,True,NEAR:20.6%,-,True,60,,flat,
+2024-10-31,THERMAX,Cup & Handle (descending neckline) — FALSE BREAKOUT,-,-,False,WATCH:26.7%,WATCH:62.7%,True,WATCH:28.6%,WATCH:62.7%,True,90,65,descending,flat
+2023-11-22,HCLTECH,Cup & Handle (descending neckline),-,-,False,-,-,False,NEAR:25.5%,NEAR:33.8%,True,240,90,flat,descending

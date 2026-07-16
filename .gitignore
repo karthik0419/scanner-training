@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Private data — telegram chat exports and parsed output (not for public repo)
+telegram_data/
+parsed/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

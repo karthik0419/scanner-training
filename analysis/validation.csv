@@ -1,0 +1,26 @@
+ts,symbol,pattern,fetched,prod_daily,prod_weekly,tuned_daily,tuned_weekly,tuned_neckline,verdict
+2022-11-15,NCC,Cup & Handle (descending handle channel),YES,NEAR:33.1%,NEAR:46.5%,NEAR:33.1%,NEAR:46.5%,flat,BOTH-HIT
+2022-11-16,TEXMACORAIL,Cup & Handle,YES,NEAR:34.6%,NEAR:54.1%,NEAR:34.6%,NEAR:54.1%,flat,BOTH-HIT
+2022-12-13,YESBANK,Cup & Handle,YES,,,,,,BOTH-MISS
+2023-01-01,TATASTEEL,Cup & Handle,YES,,,,,,BOTH-MISS
+2023-01-17,FUSION,Cup & Handle,NO,,,,,,no-data
+2023-03-19,APOLLOHOSP,Cup & Handle (descending neckline),YES,,,,NEAR:43.4%,descending,NEW-CATCH
+2023-04-01,HDFCBANK,Cup & Handle (descending neckline),YES,,NEAR:25.4%,,NEAR:25.4%,flat,BOTH-HIT
+2023-04-06,CHOLAFIN,Cup & Handle (descending neckline),YES,,NEAR:42.8%,,NEAR:42.8%,flat,BOTH-HIT
+2023-07-19,TATACONSUM,Cup & Handle (descending neckline),YES,NEAR:22.6%,,NEAR:22.6%,,flat,BOTH-HIT
+2023-07-19,WIPRO,Cup & Handle (flat neckline),YES,NEAR:14.8%,,NEAR:14.8%,,flat,BOTH-HIT
+2023-10-01,ACC,Cup & Handle (slight descending neckline),YES,,,,,,BOTH-MISS
+2023-10-12,METROPOLIS,Cup & Handle (descending neckline),YES,,,,,,BOTH-MISS
+2023-11-21,INDIGOPNTS,Cup & Handle (flat neckline),YES,,NEAR:43.3%,,NEAR:43.3%,descending,BOTH-HIT
+2023-12-05,SBIN,Cup & Handle (flat neckline),YES,,,,,,BOTH-MISS
+2023-12-18,IBREALEST,Cup & Handle (descending neckline),YES,NEAR:33.8%,NEAR:51.4%,NEAR:33.8%,NEAR:51.4%,flat,BOTH-HIT
+2024-01-09,JSWENERGY,Cup & Handle inside ascending channel,YES,,NEAR:54.8%,,NEAR:54.8%,flat,BOTH-HIT
+2024-02-27,DISHMAN,Cup & Handle (descending neckline),NO,,,,,,no-data
+2024-03-03,JAMNAAUTO,Cup & Handle (descending neckline),YES,,,NEAR:25.1%,,flat,NEW-CATCH
+2024-03-07,GRAPHITE,Cup & Handle (flat neckline),YES,NEAR:30.7%,NEAR:54.9%,NEAR:30.7%,NEAR:54.9%,flat,BOTH-HIT
+2024-04-01,BASF,Cup & Handle (descending neckline),YES,NEAR:30.5%,NEAR:31.6%,NEAR:30.5%,NEAR:31.6%,flat,BOTH-HIT
+2024-04-01,MUTHOOTFIN,Cup & Handle (descending neckline),YES,NEAR:22.6%,NEAR:42.0%,NEAR:22.6%,NEAR:42.0%,flat,BOTH-HIT
+2024-05-02,SARDAEN,Cup & Handle + resistance box,YES,NEAR:31.7%,,NEAR:31.7%,,descending,BOTH-HIT
+2024-06-10,MARICO,Cup & Handle (flat neckline) + volume,YES,NEAR:20.6%,,NEAR:20.6%,,flat,BOTH-HIT
+2024-10-31,THERMAX,Cup & Handle (descending neckline) — FALSE BREAKOUT,YES,,,WATCH:26.7%,WATCH:62.7%,flat,NEW-CATCH
+2023-11-22,HCLTECH,Cup & Handle (descending neckline),YES,,,,,,BOTH-MISS
